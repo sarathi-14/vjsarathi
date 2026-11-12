@@ -202,9 +202,14 @@ button { color: inherit; }
 .project-body > p { min-height: 55px; margin: 10px 0 13px; color: #778296; font-size: 10px; line-height: 1.75; }
 .project-tags { gap: 5px; }
 .project-tags span { padding: 5px 7px; font-size: 8px; }
-.details-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 17px; padding: 0; border: 0; color: #2563eb; background: transparent; font-size: 10px; font-weight: 600; cursor: pointer; }
+.details-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 0; padding: 0; border: 0; color: #2563eb; background: transparent; font-size: 10px; font-weight: 600; cursor: pointer; }
 .details-link svg { transition: transform .2s; }
 .details-link:hover svg { transform: translateX(4px); }
+.project-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 17px; padding-top: 12px; border-top: 1px solid #f1f4f8; }
+.code-link { display: inline-flex; align-items: center; gap: 5px; padding: 5px 9px; border: 1px solid #e2e8f0; border-radius: 6px; color: #475569; background: #f8fafc; font-size: 10px; font-weight: 600; transition: all .2s; }
+.code-link:hover { color: #2563eb; border-color: #c7d8f9; background: #eef4ff; transform: translateY(-1px); }
+.no-projects { grid-column: 1 / -1; padding: 48px 24px; text-align: center; border: 1px dashed #d5e0ee; border-radius: 12px; background: #fff; color: #64748b; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.no-projects p { margin: 0; font-size: 12px; max-width: 440px; line-height: 1.7; }
 .projects-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 25px; color: #909aab; font-size: 10px; }
 .projects-foot a { display: inline-flex; align-items: center; gap: 7px; color: #2563eb; font-weight: 600; }
 .modal-backdrop { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 22px; background: rgb(12 23 42 / 48%); backdrop-filter: blur(4px); animation: fadeIn .2s ease; }
@@ -214,7 +219,8 @@ button { color: inherit; }
 .project-modal .project-tags { margin-top: 18px; }
 .modal-close { position: absolute; top: 17px; right: 17px; width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid #e8ecf2; border-radius: 50%; background: #fff; cursor: pointer; }
 .modal-close svg { width: 16px; }
-.modal-note { margin-top: 26px; padding-top: 15px; border-top: 1px solid #edf0f4; color: #8b95a5; font-size: 10px; }
+.modal-actions { margin-top: 24px; padding-top: 18px; border-top: 1px solid #edf0f4; }
+.modal-btn { width: 100%; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 @keyframes modalIn { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: none; } }
 .experience-list { display: flex; flex-direction: column; gap: 0; max-width: 900px; margin: 0 auto; }
@@ -289,9 +295,10 @@ button { color: inherit; }
 .back-top svg { width: 12px; height: 12px; }
 .footer-bottom { display: flex; justify-content: space-between; padding-top: 17px; border-top: 1px solid #2a3851; color: #8998af; font-size: 8px; }
 .footer-spark { color: #82a9f3; }
-.floating-top { width: 37px; height: 37px; position: fixed; z-index: 20; right: 22px; bottom: 21px; display: grid; place-items: center; border: 1px solid #e4e9f0; border-radius: 50%; color: #3e5d90; background: rgb(255 255 255 / 93%); box-shadow: 0 5px 18px rgb(15 30 60 / 9%); opacity: .78; transition: opacity .2s, transform .2s; }
-.floating-top:hover { opacity: 1; transform: translateY(-3px); }
-.floating-top svg { width: 15px; transform: rotate(180deg); }
+.floating-top { width: 37px; height: 37px; position: fixed; z-index: 20; right: 22px; bottom: 21px; display: grid; place-items: center; border: 1px solid #e4e9f0; border-radius: 50%; color: #3e5d90; background: rgb(255 255 255 / 93%); box-shadow: 0 5px 18px rgb(15 30 60 / 9%); opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity .25s ease, transform .25s ease; }
+.floating-top.is-visible { opacity: .85; pointer-events: auto; transform: translateY(0); }
+.floating-top.is-visible:hover { opacity: 1; transform: translateY(-3px); }
+.floating-top svg { width: 15px; }
 .reveal { opacity: 0; transform: translateY(20px); transition: opacity .65s ease, transform .65s cubic-bezier(.2,.7,.2,1); }
 .reveal.is-visible { opacity: 1; transform: translateY(0); }
 :focus-visible { outline: 3px solid #92b3f7; outline-offset: 3px; }
@@ -390,7 +397,9 @@ button { color: inherit; }
   .project-body > p { min-height: 0; margin: 9px 0 10px; font-size: 9px; line-height: 1.65; }
   .project-tags { gap: 4px; }
   .project-tags span { padding: 4px 5px; font-size: 7px; }
-  .details-link { margin-top: 12px; font-size: 9px; }
+  .project-actions { margin-top: 10px; padding-top: 8px; }
+  .details-link { font-size: 9px; }
+  .code-link { padding: 4px 6px; font-size: 8px; }
   .projects-foot { font-size: 9px; }
   .experience-item { grid-template-columns: 34px 1fr; gap: 9px; }
   .experience-node { width: 31px; height: 31px; font-size: 8px; }
