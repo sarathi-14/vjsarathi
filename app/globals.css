@@ -179,10 +179,12 @@ button { color: inherit; }
 .art-02 { background: #e7f4f3; }
 .art-03 { background: #f1edfa; }
 .art-04 { background: #fdf2ec; }
+.art-05 { background: #ecf8f1; }
 .project-art-top { position: absolute; z-index: 2; top: 14px; left: 15px; right: 15px; display: flex; justify-content: space-between; color: #536a91; font-size: 9px; letter-spacing: .3px; }
 .art-02 .project-art-top { color: #4f817a; }
 .art-03 .project-art-top { color: #786a9c; }
 .art-04 .project-art-top { color: #9c6248; }
+.art-05 .project-art-top { color: #467d5f; }
 .project-graphic { position: absolute; width: 140px; height: 140px; top: 50%; left: 50%; transform: translate(-50%, -46%); display: grid; place-items: center; }
 .project-graphic > span { z-index: 1; width: 60px; height: 60px; display: grid; place-items: center; border: 1px solid rgb(255 255 255 / 95%); border-radius: 20px; color: #2563eb; background: rgb(255 255 255 / 75%); box-shadow: 0 12px 28px rgb(46 86 155 / 12%); backdrop-filter: blur(10px); transform: rotate(-7deg); transition: transform .3s; }
 .project-card:hover .project-graphic > span { transform: rotate(0) scale(1.08); }
@@ -190,12 +192,14 @@ button { color: inherit; }
 .art-02 .project-graphic > span { color: #158579; }
 .art-03 .project-graphic > span { color: #7963b2; }
 .art-04 .project-graphic > span { color: #c86438; }
+.art-05 .project-graphic > span { color: #248a55; }
 .graphic-ring { position: absolute; border: 1px solid rgb(37 99 235 / 17%); border-radius: 50%; }
 .ring-one { width: 116px; height: 116px; }
 .ring-two { width: 144px; height: 144px; border-style: dashed; opacity: .7; }
 .art-02 .graphic-ring { border-color: rgb(21 133 121 / 20%); }
 .art-03 .graphic-ring { border-color: rgb(121 99 178 / 20%); }
 .art-04 .graphic-ring { border-color: rgb(200 100 56 / 20%); }
+.art-05 .graphic-ring { border-color: rgb(36 138 85 / 20%); }
 .project-art-caption { position: absolute; bottom: 13px; left: 16px; color: #8ea0bf; font-size: 8px; letter-spacing: 1.5px; }
 .project-body { padding: 19px; }
 .project-title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }

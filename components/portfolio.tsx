@@ -3,7 +3,7 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import {
   ArrowDown, ArrowDownRight, ArrowRight, ArrowUp, ArrowUpRight, BarChart3, BrainCircuit,
-  Check, Code2, Copy, Database, GraduationCap, Mail, MapPin, Menu, Phone, Sparkles, X, Zap,
+  Check, Code2, Copy, Database, Eye, GraduationCap, Mail, MapPin, Menu, Phone, Sparkles, X, Zap,
 } from 'lucide-react'
 
 const photo = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-11-10%20at%208.44.13%20AM-oMGaWYrW5fUWkLRF57K4mFUyiRi2Cv.jpeg'
@@ -13,9 +13,18 @@ const socials = {
 }
 const projects = [
   {
-    title: 'Zomato Sentiment analysis',
+    title: 'Ariel Image Detection',
     category: 'Machine Learning',
     number: '01',
+    description: 'End-to-end computer vision system for bird and drone classification and detection in aerial imagery using Custom CNN, Transfer Learning, YOLOv8, and Streamlit.',
+    stack: ['Python', 'TensorFlow', 'YOLOv8', 'Streamlit'],
+    icon: <Eye />,
+    github: 'https://github.com/sarathi-14/Arieal-Image-Detection-task2.git',
+  },
+  {
+    title: 'Zomato Sentiment analysis',
+    category: 'Machine Learning',
+    number: '02',
     description: 'End-to-end ML & NLP system combining restaurant metadata and 10,000 customer reviews to classify multi-class sentiment (Positive, Neutral, Negative) with a Streamlit app.',
     stack: ['Python', 'NLP', 'Scikit-learn', 'Streamlit'],
     icon: <Sparkles />,
@@ -24,7 +33,7 @@ const projects = [
   {
     title: 'Iris flower classification',
     category: 'Machine Learning',
-    number: '02',
+    number: '03',
     description: 'A classification project using the Iris dataset to predict flower species from their measurements.',
     stack: ['Python', 'Scikit-learn', 'Pandas', 'NumPy'],
     icon: <BrainCircuit />,
@@ -33,7 +42,7 @@ const projects = [
   {
     title: 'Unemployment analysis in India',
     category: 'Data Science',
-    number: '03',
+    number: '04',
     description: 'Exploring unemployment trends in India through data analysis and visualizations.',
     stack: ['Python', 'Pandas', 'NumPy', 'Matplotlib'],
     icon: <BarChart3 />,
@@ -42,7 +51,7 @@ const projects = [
   {
     title: 'Car price prediction',
     category: 'Machine Learning',
-    number: '04',
+    number: '05',
     description: 'A machine learning project that estimates car prices from vehicle attributes and dataset features.',
     stack: ['Python', 'Pandas', 'Scikit-learn'],
     icon: <Zap />,
