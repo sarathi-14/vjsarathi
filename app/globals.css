@@ -173,25 +173,29 @@ button { color: inherit; }
 .filter-list button:hover { color: #2563eb; }
 .filter-list button.filter-active { color: #1d4ed8; border-color: #dce7fd; background: #eef4ff; font-weight: 600; }
 .project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
-.project-card { overflow: hidden; border: 1px solid #e6eaf0; border-radius: 11px; background: #fff; transition: transform .25s, box-shadow .25s; }
+.project-card { overflow: hidden; border: 1px solid #e6eaf0; border-radius: 11px; background: #fff; cursor: pointer; transition: transform .25s, box-shadow .25s; }
 .project-card:hover { transform: translateY(-5px); box-shadow: 0 16px 38px rgb(26 45 80 / 9%); }
 .project-art { height: 180px; position: relative; overflow: hidden; background: #eaf1ff; }
 .art-02 { background: #e7f4f3; }
 .art-03 { background: #f1edfa; }
+.art-04 { background: #fdf2ec; }
 .project-art-top { position: absolute; z-index: 2; top: 14px; left: 15px; right: 15px; display: flex; justify-content: space-between; color: #536a91; font-size: 9px; letter-spacing: .3px; }
 .art-02 .project-art-top { color: #4f817a; }
 .art-03 .project-art-top { color: #786a9c; }
+.art-04 .project-art-top { color: #9c6248; }
 .project-graphic { position: absolute; width: 140px; height: 140px; top: 50%; left: 50%; transform: translate(-50%, -46%); display: grid; place-items: center; }
 .project-graphic > span { z-index: 1; width: 60px; height: 60px; display: grid; place-items: center; border: 1px solid rgb(255 255 255 / 95%); border-radius: 20px; color: #2563eb; background: rgb(255 255 255 / 75%); box-shadow: 0 12px 28px rgb(46 86 155 / 12%); backdrop-filter: blur(10px); transform: rotate(-7deg); transition: transform .3s; }
 .project-card:hover .project-graphic > span { transform: rotate(0) scale(1.08); }
 .project-graphic > span svg { width: 26px; height: 26px; }
 .art-02 .project-graphic > span { color: #158579; }
 .art-03 .project-graphic > span { color: #7963b2; }
+.art-04 .project-graphic > span { color: #c86438; }
 .graphic-ring { position: absolute; border: 1px solid rgb(37 99 235 / 17%); border-radius: 50%; }
 .ring-one { width: 116px; height: 116px; }
 .ring-two { width: 144px; height: 144px; border-style: dashed; opacity: .7; }
 .art-02 .graphic-ring { border-color: rgb(21 133 121 / 20%); }
 .art-03 .graphic-ring { border-color: rgb(121 99 178 / 20%); }
+.art-04 .graphic-ring { border-color: rgb(200 100 56 / 20%); }
 .project-art-caption { position: absolute; bottom: 13px; left: 16px; color: #8ea0bf; font-size: 8px; letter-spacing: 1.5px; }
 .project-body { padding: 19px; }
 .project-title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }

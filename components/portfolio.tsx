@@ -13,9 +13,18 @@ const socials = {
 }
 const projects = [
   {
-    title: 'Iris flower classification',
+    title: 'Zomato Sentiment analysis',
     category: 'Machine Learning',
     number: '01',
+    description: 'Sentiment analysis on Zomato restaurant reviews using NLP and machine learning techniques to classify customer feedback.',
+    stack: ['Python', 'NLP', 'Pandas', 'Scikit-learn'],
+    icon: <Sparkles />,
+    github: 'https://github.com/sarathi-14/zomato-labmentix-intern-task1.git',
+  },
+  {
+    title: 'Iris flower classification',
+    category: 'Machine Learning',
+    number: '02',
     description: 'A classification project using the Iris dataset to predict flower species from their measurements.',
     stack: ['Python', 'Scikit-learn', 'Pandas', 'NumPy'],
     icon: <BrainCircuit />,
@@ -24,7 +33,7 @@ const projects = [
   {
     title: 'Unemployment analysis in India',
     category: 'Data Science',
-    number: '02',
+    number: '03',
     description: 'Exploring unemployment trends in India through data analysis and visualizations.',
     stack: ['Python', 'Pandas', 'NumPy', 'Matplotlib'],
     icon: <BarChart3 />,
@@ -33,7 +42,7 @@ const projects = [
   {
     title: 'Car price prediction',
     category: 'Machine Learning',
-    number: '03',
+    number: '04',
     description: 'A machine learning project that estimates car prices from vehicle attributes and dataset features.',
     stack: ['Python', 'Pandas', 'Scikit-learn'],
     icon: <Zap />,
@@ -350,6 +359,10 @@ function Projects() {
                 className="project-card reveal is-visible"
                 key={project.title}
                 style={{ animationDelay: `${i * 100}ms` }}
+                onClick={e => {
+                  if ((e.target as HTMLElement).closest('a, button')) return
+                  window.open(project.github, '_blank', 'noopener,noreferrer')
+                }}
               >
                 <div className={`project-art art-${project.number}`}>
                   <div className="project-art-top">
