@@ -6,7 +6,7 @@ import {
   Check, Code2, Copy, Database, Eye, GraduationCap, Mail, MapPin, Menu, Phone, Sparkles, X, Zap,
 } from 'lucide-react'
 
-const photo = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-11-10%20at%208.44.13%20AM-oMGaWYrW5fUWkLRF57K4mFUyiRi2Cv.jpeg'
+const photo = '/profile.jpg'
 const socials = {
   github: 'https://github.com/sarathi-14',
   linkedin: 'https://www.linkedin.com/in/vijayasarathi-s-p-49985332b',
